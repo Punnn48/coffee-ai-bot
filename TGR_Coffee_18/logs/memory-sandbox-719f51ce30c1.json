@@ -1,0 +1,51 @@
+{
+  "sent": {
+    "R1": [
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 129.97,
+        "buyer": "6 ทรีอินวันฟู้ดส์",
+        "buyer_type": "INSTANT",
+        "tv": 126.18,
+        "markup": 1.030036,
+        "offered_kg": 180
+      },
+      {
+        "rfq_id": "R1-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 129.97,
+        "buyer": "6 ทรีอินวันฟู้ดส์",
+        "buyer_type": "INSTANT",
+        "tv": 126.18,
+        "markup": 1.030036,
+        "offered_kg": 60
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 115.94,
+        "buyer": "3 สยามคอมเมิร์ซ",
+        "buyer_type": "COMMERCIAL",
+        "tv": 112.56,
+        "markup": 1.030028,
+        "offered_kg": 180
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 115.94,
+        "buyer": "3 สยามคอมเมิร์ซ",
+        "buyer_type": "COMMERCIAL",
+        "tv": 112.56,
+        "markup": 1.030028,
+        "offered_kg": 60
+      }
+    ]
+  },
+  "rounds": []
+}

@@ -1,0 +1,475 @@
+{
+ "sent": {
+  "R4": [
+   {
+    "rfq_id": "R4-07",
+    "lot_id": "LOT-T54-2",
+    "kg": 180,
+    "price_per_kg": 118.77,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R4-06",
+    "lot_id": "LOT-T54-2",
+    "kg": 60,
+    "price_per_kg": 118.77,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R4-06",
+    "lot_id": "LOT-T54-3",
+    "kg": 180,
+    "price_per_kg": 122.83,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R4-07",
+    "lot_id": "LOT-T54-3",
+    "kg": 60,
+    "price_per_kg": 122.83,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   }
+  ],
+  "R5": [
+   {
+    "rfq_id": "R5-07",
+    "lot_id": "LOT-T54-2",
+    "kg": 180,
+    "price_per_kg": 118.77,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R5-07",
+    "lot_id": "LOT-T54-3",
+    "kg": 120,
+    "price_per_kg": 122.83,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R5-05",
+    "lot_id": "LOT-T54-2",
+    "kg": 60,
+    "price_per_kg": 118.77,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "R5-05",
+    "lot_id": "LOT-T54-3",
+    "kg": 60,
+    "price_per_kg": 122.83,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   }
+  ],
+  "R6": [
+   {
+    "rfq_id": "R6-08",
+    "lot_id": "LOT-T54-2",
+    "kg": 240,
+    "price_per_kg": 109.6,
+    "buyer_type": "COMMERCIAL",
+    "markup": 0.956
+   },
+   {
+    "rfq_id": "R6-08",
+    "lot_id": "LOT-T54-3",
+    "kg": 180,
+    "price_per_kg": 113.34,
+    "buyer_type": "COMMERCIAL",
+    "markup": 0.956
+   },
+   {
+    "rfq_id": "R6-05",
+    "lot_id": "LOT-T54-3",
+    "kg": 60,
+    "price_per_kg": 113.34,
+    "buyer_type": "COMMERCIAL",
+    "markup": 0.956
+   },
+   {
+    "rfq_id": "R6-04",
+    "lot_id": "LOT-T54-2",
+    "kg": 120,
+    "price_per_kg": 109.6,
+    "buyer_type": "COMMERCIAL",
+    "markup": 0.956
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round_id": "R3",
+   "kind": "real",
+   "my_offers": [],
+   "market_summary": [
+    {
+     "rfq_id": "R3-01",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 660,
+     "bought_kg": 0,
+     "offers": 1,
+     "price_min": null,
+     "price_max": null,
+     "price_avg": null
+    },
+    {
+     "rfq_id": "R3-02",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 540,
+     "bought_kg": 300,
+     "offers": 12,
+     "price_min": 109.28,
+     "price_max": 109.28,
+     "price_avg": 109.28
+    },
+    {
+     "rfq_id": "R3-03",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 660,
+     "bought_kg": 660,
+     "offers": 18,
+     "price_min": 92.15,
+     "price_max": 117.0,
+     "price_avg": 101.14
+    },
+    {
+     "rfq_id": "R3-04",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 480,
+     "bought_kg": 180,
+     "offers": 5,
+     "price_min": 115.32,
+     "price_max": 122.92,
+     "price_avg": 119.57
+    },
+    {
+     "rfq_id": "R3-05",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 540,
+     "bought_kg": 480,
+     "offers": 14,
+     "price_min": 90.77,
+     "price_max": 115.26,
+     "price_avg": 101.05
+    },
+    {
+     "rfq_id": "R3-06",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 360,
+     "bought_kg": 360,
+     "offers": 5,
+     "price_min": 80.45,
+     "price_max": 120.41,
+     "price_avg": 102.4
+    },
+    {
+     "rfq_id": "R3-07",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 720,
+     "bought_kg": 480,
+     "offers": 5,
+     "price_min": 98.33,
+     "price_max": 128.15,
+     "price_avg": 116.61
+    },
+    {
+     "rfq_id": "R3-08",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 720,
+     "bought_kg": 300,
+     "offers": 4,
+     "price_min": 105.67,
+     "price_max": 132.51,
+     "price_avg": 119.7
+    }
+   ]
+  },
+  {
+   "round_id": "R4",
+   "kind": "real",
+   "my_offers": [
+    {
+     "offer_id": "O00248",
+     "round_id": "R4",
+     "rfq_id": "R4-07",
+     "lot_id": "LOT-T54-2",
+     "kg": 180,
+     "price_per_kg": 118.77,
+     "status": "OUTBID",
+     "filled_kg": 0
+    },
+    {
+     "offer_id": "O00249",
+     "round_id": "R4",
+     "rfq_id": "R4-06",
+     "lot_id": "LOT-T54-2",
+     "kg": 60,
+     "price_per_kg": 118.77,
+     "status": "ACCEPTED",
+     "filled_kg": 60
+    },
+    {
+     "offer_id": "O00250",
+     "round_id": "R4",
+     "rfq_id": "R4-06",
+     "lot_id": "LOT-T54-3",
+     "kg": 180,
+     "price_per_kg": 122.83,
+     "status": "ACCEPTED",
+     "filled_kg": 180
+    },
+    {
+     "offer_id": "O00251",
+     "round_id": "R4",
+     "rfq_id": "R4-07",
+     "lot_id": "LOT-T54-3",
+     "kg": 60,
+     "price_per_kg": 122.83,
+     "status": "OUTBID",
+     "filled_kg": 0
+    }
+   ],
+   "market_summary": [
+    {
+     "rfq_id": "R4-01",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 600,
+     "bought_kg": 480,
+     "offers": 4,
+     "price_min": 97.41,
+     "price_max": 122.22,
+     "price_avg": 115.85
+    },
+    {
+     "rfq_id": "R4-02",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 540,
+     "bought_kg": 540,
+     "offers": 9,
+     "price_min": 74.39,
+     "price_max": 108.89,
+     "price_avg": 88.49
+    },
+    {
+     "rfq_id": "R4-03",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 600,
+     "bought_kg": 600,
+     "offers": 7,
+     "price_min": 105.67,
+     "price_max": 132.51,
+     "price_avg": 120.2
+    },
+    {
+     "rfq_id": "R4-04",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 480,
+     "bought_kg": 480,
+     "offers": 13,
+     "price_min": 79.89,
+     "price_max": 111.4,
+     "price_avg": 87.04
+    },
+    {
+     "rfq_id": "R4-05",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 600,
+     "bought_kg": 120,
+     "offers": 8,
+     "price_min": 94.2,
+     "price_max": 94.2,
+     "price_avg": 94.2
+    },
+    {
+     "rfq_id": "R4-06",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 600,
+     "bought_kg": 540,
+     "offers": 5,
+     "price_min": 107.68,
+     "price_max": 132.31,
+     "price_avg": 117.21
+    },
+    {
+     "rfq_id": "R4-07",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 720,
+     "bought_kg": 720,
+     "offers": 12,
+     "price_min": 116.81,
+     "price_max": 124.7,
+     "price_avg": 122.98
+    },
+    {
+     "rfq_id": "R4-08",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 480,
+     "bought_kg": 0,
+     "offers": 2,
+     "price_min": null,
+     "price_max": null,
+     "price_avg": null
+    }
+   ]
+  },
+  {
+   "round_id": "R5",
+   "kind": "real",
+   "my_offers": [
+    {
+     "offer_id": "O00304",
+     "round_id": "R5",
+     "rfq_id": "R5-07",
+     "lot_id": "LOT-T54-2",
+     "kg": 180,
+     "price_per_kg": 118.77,
+     "status": "OUTBID",
+     "filled_kg": 0
+    },
+    {
+     "offer_id": "O00305",
+     "round_id": "R5",
+     "rfq_id": "R5-07",
+     "lot_id": "LOT-T54-3",
+     "kg": 120,
+     "price_per_kg": 122.83,
+     "status": "OUTBID",
+     "filled_kg": 0
+    },
+    {
+     "offer_id": "O00306",
+     "round_id": "R5",
+     "rfq_id": "R5-05",
+     "lot_id": "LOT-T54-2",
+     "kg": 60,
+     "price_per_kg": 118.77,
+     "status": "OUTBID",
+     "filled_kg": 0
+    },
+    {
+     "offer_id": "O00307",
+     "round_id": "R5",
+     "rfq_id": "R5-05",
+     "lot_id": "LOT-T54-3",
+     "kg": 60,
+     "price_per_kg": 122.83,
+     "status": "OUTBID",
+     "filled_kg": 0
+    }
+   ],
+   "market_summary": [
+    {
+     "rfq_id": "R5-01",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 840,
+     "bought_kg": 180,
+     "offers": 2,
+     "price_min": 109.81,
+     "price_max": 114.5,
+     "price_avg": 111.37
+    },
+    {
+     "rfq_id": "R5-02",
+     "buyer": "4 ชุมพรคั่วบด",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 540,
+     "bought_kg": 540,
+     "offers": 5,
+     "price_min": 110.72,
+     "price_max": 121.04,
+     "price_avg": 115.31
+    },
+    {
+     "rfq_id": "R5-03",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 480,
+     "bought_kg": 0,
+     "offers": 3,
+     "price_min": null,
+     "price_max": null,
+     "price_avg": null
+    },
+    {
+     "rfq_id": "R5-04",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 480,
+     "bought_kg": 180,
+     "offers": 11,
+     "price_min": 81.0,
+     "price_max": 86.91,
+     "price_avg": 82.97
+    },
+    {
+     "rfq_id": "R5-05",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 540,
+     "bought_kg": 540,
+     "offers": 6,
+     "price_min": 114.91,
+     "price_max": 117.47,
+     "price_avg": 115.19
+    },
+    {
+     "rfq_id": "R5-06",
+     "buyer": "5 อินสแตนท์ไทย",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 360,
+     "bought_kg": 120,
+     "offers": 3,
+     "price_min": 85.09,
+     "price_max": 85.09,
+     "price_avg": 85.09
+    },
+    {
+     "rfq_id": "R5-07",
+     "buyer": "3 สยามคอมเมิร์ซ",
+     "buyer_type": "COMMERCIAL",
+     "wanted_kg": 600,
+     "bought_kg": 600,
+     "offers": 11,
+     "price_min": 116.46,
+     "price_max": 131.15,
+     "price_avg": 120.81
+    },
+    {
+     "rfq_id": "R5-08",
+     "buyer": "6 ทรีอินวันฟู้ดส์",
+     "buyer_type": "INSTANT",
+     "wanted_kg": 780,
+     "bought_kg": 780,
+     "offers": 15,
+     "price_min": 76.04,
+     "price_max": 121.73,
+     "price_avg": 95.17
+    }
+   ]
+  }
+ ]
+}

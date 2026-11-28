@@ -1,0 +1,760 @@
+{
+  "sent": {},
+  "rounds": [
+    {
+      "round_id": "R1",
+      "kind": "real",
+      "my_offers": [
+        {
+          "offer_id": "O00071",
+          "round_id": "R1",
+          "rfq_id": "R1-02",
+          "lot_id": "LOT-T54-4",
+          "kg": 180,
+          "price_per_kg": 112.6,
+          "status": "ACCEPTED",
+          "filled_kg": 180
+        },
+        {
+          "offer_id": "O00072",
+          "round_id": "R1",
+          "rfq_id": "R1-06",
+          "lot_id": "LOT-T54-4",
+          "kg": 60,
+          "price_per_kg": 112.6,
+          "status": "ACCEPTED",
+          "filled_kg": 60
+        },
+        {
+          "offer_id": "O00073",
+          "round_id": "R1",
+          "rfq_id": "R1-04",
+          "lot_id": "LOT-T54-4",
+          "kg": 60,
+          "price_per_kg": 112.6,
+          "status": "ACCEPTED",
+          "filled_kg": 60
+        }
+      ],
+      "market_summary": [
+        {
+          "rfq_id": "R1-01",
+          "buyer": "5 อินสแตนท์ไทย",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1200,
+          "bought_kg": 1200,
+          "offers": 51,
+          "price_min": 85.28,
+          "price_max": 103.53,
+          "price_avg": 92.27
+        },
+        {
+          "rfq_id": "R1-02",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 180,
+          "offers": 3,
+          "price_min": 112.6,
+          "price_max": 112.6,
+          "price_avg": 112.6
+        },
+        {
+          "rfq_id": "R1-03",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 840,
+          "bought_kg": 120,
+          "offers": 4,
+          "price_min": 115.92,
+          "price_max": 126.23,
+          "price_avg": 121.08
+        },
+        {
+          "rfq_id": "R1-04",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 120,
+          "bought_kg": 120,
+          "offers": 4,
+          "price_min": 112.6,
+          "price_max": 136.93,
+          "price_avg": 124.77
+        },
+        {
+          "rfq_id": "R1-05",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 480,
+          "bought_kg": 480,
+          "offers": 10,
+          "price_min": 109.64,
+          "price_max": 127.01,
+          "price_avg": 121.12
+        },
+        {
+          "rfq_id": "R1-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 112.6,
+          "price_max": 112.6,
+          "price_avg": 112.6
+        }
+      ]
+    },
+    {
+      "round_id": "R2",
+      "kind": "real",
+      "my_offers": [
+        {
+          "offer_id": "O00146",
+          "round_id": "R2",
+          "rfq_id": "R2-03",
+          "lot_id": "LOT-T54-6",
+          "kg": 180,
+          "price_per_kg": 100.56,
+          "status": "ACCEPTED",
+          "filled_kg": 180
+        },
+        {
+          "offer_id": "O00147",
+          "round_id": "R2",
+          "rfq_id": "R2-01",
+          "lot_id": "LOT-T54-2",
+          "kg": 120,
+          "price_per_kg": 92.72,
+          "status": "ACCEPTED",
+          "filled_kg": 120
+        }
+      ],
+      "market_summary": [
+        {
+          "rfq_id": "R2-01",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1020,
+          "bought_kg": 1020,
+          "offers": 45,
+          "price_min": 92.72,
+          "price_max": 109.74,
+          "price_avg": 95.65
+        },
+        {
+          "rfq_id": "R2-02",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 180,
+          "bought_kg": 180,
+          "offers": 11,
+          "price_min": 98.6,
+          "price_max": 112.34,
+          "price_avg": 107.12
+        },
+        {
+          "rfq_id": "R2-03",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 540,
+          "bought_kg": 480,
+          "offers": 5,
+          "price_min": 100.56,
+          "price_max": 126.23,
+          "price_avg": 110.95
+        },
+        {
+          "rfq_id": "R2-04",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 120,
+          "offers": 2,
+          "price_min": 134.86,
+          "price_max": 134.86,
+          "price_avg": 134.86
+        },
+        {
+          "rfq_id": "R2-05",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 60,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R2-06",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 720,
+          "bought_kg": 480,
+          "offers": 8,
+          "price_min": 114.76,
+          "price_max": 126.23,
+          "price_avg": 120.77
+        },
+        {
+          "rfq_id": "R2-07",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 115.04,
+          "price_max": 115.04,
+          "price_avg": 115.04
+        },
+        {
+          "rfq_id": "R2-08",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 180,
+          "offers": 2,
+          "price_min": 140.95,
+          "price_max": 141.38,
+          "price_avg": 141.09
+        }
+      ]
+    },
+    {
+      "round_id": "R3",
+      "kind": "real",
+      "my_offers": [
+        {
+          "offer_id": "O00223",
+          "round_id": "R3",
+          "rfq_id": "R3-03",
+          "lot_id": "LOT-T54-2",
+          "kg": 300,
+          "price_per_kg": 91.43,
+          "status": "ACCEPTED",
+          "filled_kg": 300
+        }
+      ],
+      "market_summary": [
+        {
+          "rfq_id": "R3-01",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 120,
+          "bought_kg": 120,
+          "offers": 8,
+          "price_min": 93.99,
+          "price_max": 99.25,
+          "price_avg": 96.62
+        },
+        {
+          "rfq_id": "R3-02",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 120,
+          "offers": 1,
+          "price_min": 112.01,
+          "price_max": 112.01,
+          "price_avg": 112.01
+        },
+        {
+          "rfq_id": "R3-03",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1080,
+          "bought_kg": 1080,
+          "offers": 42,
+          "price_min": 87.27,
+          "price_max": 109.17,
+          "price_avg": 94.59
+        },
+        {
+          "rfq_id": "R3-04",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 840,
+          "bought_kg": 300,
+          "offers": 9,
+          "price_min": 115.92,
+          "price_max": 126.23,
+          "price_avg": 120.64
+        },
+        {
+          "rfq_id": "R3-05",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 240,
+          "bought_kg": 120,
+          "offers": 1,
+          "price_min": 131.85,
+          "price_max": 131.85,
+          "price_avg": 131.85
+        },
+        {
+          "rfq_id": "R3-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R3-07",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 480,
+          "bought_kg": 480,
+          "offers": 15,
+          "price_min": 106.05,
+          "price_max": 126.23,
+          "price_avg": 121.54
+        }
+      ]
+    },
+    {
+      "round_id": "R4",
+      "kind": "real",
+      "my_offers": [
+        {
+          "offer_id": "O00295",
+          "round_id": "R4",
+          "rfq_id": "R4-03",
+          "lot_id": "LOT-T54-5",
+          "kg": 180,
+          "price_per_kg": 104.19,
+          "status": "ACCEPTED",
+          "filled_kg": 180
+        },
+        {
+          "offer_id": "O00296",
+          "round_id": "R4",
+          "rfq_id": "R4-03",
+          "lot_id": "LOT-T54-3",
+          "kg": 120,
+          "price_per_kg": 71.92,
+          "status": "ACCEPTED",
+          "filled_kg": 120
+        }
+      ],
+      "market_summary": [
+        {
+          "rfq_id": "R4-01",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 240,
+          "bought_kg": 240,
+          "offers": 3,
+          "price_min": 126.23,
+          "price_max": 149.77,
+          "price_avg": 135.9
+        },
+        {
+          "rfq_id": "R4-02",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 1020,
+          "bought_kg": 900,
+          "offers": 12,
+          "price_min": 114.76,
+          "price_max": 126.23,
+          "price_avg": 121.25
+        },
+        {
+          "rfq_id": "R4-03",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1200,
+          "bought_kg": 1200,
+          "offers": 51,
+          "price_min": 71.92,
+          "price_max": 107.93,
+          "price_avg": 95.11
+        },
+        {
+          "rfq_id": "R4-04",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 180,
+          "offers": 2,
+          "price_min": 127.7,
+          "price_max": 127.7,
+          "price_avg": 127.7
+        },
+        {
+          "rfq_id": "R4-05",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 300,
+          "bought_kg": 180,
+          "offers": 5,
+          "price_min": 113.61,
+          "price_max": 128.75,
+          "price_avg": 120.2
+        }
+      ]
+    },
+    {
+      "round_id": "R5",
+      "kind": "real",
+      "my_offers": [
+        {
+          "offer_id": "O00370",
+          "round_id": "R5",
+          "rfq_id": "R5-05",
+          "lot_id": "LOT-T54-2",
+          "kg": 60,
+          "price_per_kg": 88.98,
+          "status": "ACCEPTED",
+          "filled_kg": 60
+        },
+        {
+          "offer_id": "O00371",
+          "round_id": "R5",
+          "rfq_id": "R5-05",
+          "lot_id": "LOT-T54-1",
+          "kg": 60,
+          "price_per_kg": 78.92,
+          "status": "ACCEPTED",
+          "filled_kg": 60
+        }
+      ],
+      "market_summary": [
+        {
+          "rfq_id": "R5-01",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 420,
+          "bought_kg": 300,
+          "offers": 4,
+          "price_min": 119.68,
+          "price_max": 121.21,
+          "price_avg": 119.99
+        },
+        {
+          "rfq_id": "R5-02",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 300,
+          "bought_kg": 300,
+          "offers": 10,
+          "price_min": 99.59,
+          "price_max": 126.23,
+          "price_avg": 113.51
+        },
+        {
+          "rfq_id": "R5-03",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 240,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 126.23,
+          "price_max": 126.23,
+          "price_avg": 126.23
+        },
+        {
+          "rfq_id": "R5-04",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R5-05",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1200,
+          "bought_kg": 1200,
+          "offers": 53,
+          "price_min": 78.92,
+          "price_max": 110.41,
+          "price_avg": 97.45
+        },
+        {
+          "rfq_id": "R5-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 141.38,
+          "price_max": 141.38,
+          "price_avg": 141.38
+        },
+        {
+          "rfq_id": "R5-07",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 600,
+          "bought_kg": 420,
+          "offers": 6,
+          "price_min": 104.42,
+          "price_max": 127.49,
+          "price_avg": 115.07
+        }
+      ]
+    },
+    {
+      "round_id": "R6",
+      "kind": "real",
+      "my_offers": [],
+      "market_summary": [
+        {
+          "rfq_id": "R6-01",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 480,
+          "bought_kg": 120,
+          "offers": 2,
+          "price_min": 117.08,
+          "price_max": 131.28,
+          "price_avg": 124.18
+        },
+        {
+          "rfq_id": "R6-02",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 143.9,
+          "price_max": 143.9,
+          "price_avg": 143.9
+        },
+        {
+          "rfq_id": "R6-03",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 420,
+          "bought_kg": 180,
+          "offers": 4,
+          "price_min": 115.92,
+          "price_max": 126.23,
+          "price_avg": 119.36
+        },
+        {
+          "rfq_id": "R6-04",
+          "buyer": "5 อินสแตนท์ไทย",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1200,
+          "bought_kg": 1200,
+          "offers": 39,
+          "price_min": 74.98,
+          "price_max": 95.91,
+          "price_avg": 89.4
+        },
+        {
+          "rfq_id": "R6-05",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 152.22,
+          "price_max": 152.22,
+          "price_avg": 152.22
+        },
+        {
+          "rfq_id": "R6-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 115.42,
+          "price_max": 115.42,
+          "price_avg": 115.42
+        },
+        {
+          "rfq_id": "R6-07",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 420,
+          "bought_kg": 420,
+          "offers": 8,
+          "price_min": 115.92,
+          "price_max": 128.75,
+          "price_avg": 122.86
+        },
+        {
+          "rfq_id": "R6-08",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 120,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 126.23,
+          "price_max": 126.23,
+          "price_avg": 126.23
+        }
+      ]
+    },
+    {
+      "round_id": "R7",
+      "kind": "real",
+      "my_offers": [],
+      "market_summary": [
+        {
+          "rfq_id": "R7-01",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 360,
+          "bought_kg": 360,
+          "offers": 5,
+          "price_min": 117.32,
+          "price_max": 127.49,
+          "price_avg": 122.41
+        },
+        {
+          "rfq_id": "R7-02",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 1200,
+          "bought_kg": 1200,
+          "offers": 38,
+          "price_min": 74.13,
+          "price_max": 109.82,
+          "price_avg": 99.8
+        },
+        {
+          "rfq_id": "R7-03",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 120,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R7-04",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 120,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 126.23,
+          "price_max": 126.23,
+          "price_avg": 126.23
+        },
+        {
+          "rfq_id": "R7-05",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 960,
+          "bought_kg": 840,
+          "offers": 12,
+          "price_min": 111.42,
+          "price_max": 131.28,
+          "price_avg": 122.18
+        },
+        {
+          "rfq_id": "R7-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 240,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        }
+      ]
+    },
+    {
+      "round_id": "R8",
+      "kind": "real",
+      "my_offers": [],
+      "market_summary": [
+        {
+          "rfq_id": "R8-01",
+          "buyer": "5 อินสแตนท์ไทย",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 360,
+          "bought_kg": 360,
+          "offers": 9,
+          "price_min": 75.83,
+          "price_max": 112.34,
+          "price_avg": 94.47
+        },
+        {
+          "rfq_id": "R8-02",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 840,
+          "bought_kg": 840,
+          "offers": 26,
+          "price_min": 73.28,
+          "price_max": 110.41,
+          "price_avg": 99.11
+        },
+        {
+          "rfq_id": "R8-03",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 60,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R8-04",
+          "buyer": "2 บางกอกบลูม",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R8-05",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 60,
+          "bought_kg": 60,
+          "offers": 1,
+          "price_min": 114.91,
+          "price_max": 114.91,
+          "price_avg": 114.91
+        },
+        {
+          "rfq_id": "R8-06",
+          "buyer": "1 ดอยช้างโรสเตอร์",
+          "buyer_type": "SPECIALTY",
+          "wanted_kg": 180,
+          "bought_kg": 0,
+          "offers": 0,
+          "price_min": null,
+          "price_max": null,
+          "price_avg": null
+        },
+        {
+          "rfq_id": "R8-07",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 1260,
+          "bought_kg": 420,
+          "offers": 5,
+          "price_min": 115.92,
+          "price_max": 130.02,
+          "price_avg": 119.43
+        }
+      ]
+    }
+  ]
+}

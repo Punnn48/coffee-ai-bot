@@ -1,0 +1,89 @@
+{
+  "sent": {},
+  "rounds": [
+    {
+      "round_id": "R3",
+      "kind": "real",
+      "my_offers": [],
+      "market_summary": [
+        {
+          "rfq_id": "R3-01",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 900,
+          "bought_kg": 900,
+          "offers": 13,
+          "price_min": 81.26,
+          "price_max": 117.64,
+          "price_avg": 106.16
+        },
+        {
+          "rfq_id": "R3-02",
+          "buyer": "6 ทรีอินวันฟู้ดส์",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 240,
+          "bought_kg": 240,
+          "offers": 4,
+          "price_min": 77.27,
+          "price_max": 77.27,
+          "price_avg": 77.27
+        },
+        {
+          "rfq_id": "R3-03",
+          "buyer": "5 อินสแตนท์ไทย",
+          "buyer_type": "INSTANT",
+          "wanted_kg": 840,
+          "bought_kg": 840,
+          "offers": 27,
+          "price_min": 76.68,
+          "price_max": 111.74,
+          "price_avg": 93.83
+        },
+        {
+          "rfq_id": "R3-04",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 540,
+          "bought_kg": 540,
+          "offers": 9,
+          "price_min": 94.76,
+          "price_max": 125.64,
+          "price_avg": 114.57
+        },
+        {
+          "rfq_id": "R3-05",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 600,
+          "bought_kg": 360,
+          "offers": 4,
+          "price_min": 117.62,
+          "price_max": 128.95,
+          "price_avg": 124.01
+        },
+        {
+          "rfq_id": "R3-06",
+          "buyer": "3 สยามคอมเมิร์ซ",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 600,
+          "bought_kg": 600,
+          "offers": 4,
+          "price_min": 111.77,
+          "price_max": 133.07,
+          "price_avg": 123.33
+        },
+        {
+          "rfq_id": "R3-07",
+          "buyer": "4 ชุมพรคั่วบด",
+          "buyer_type": "COMMERCIAL",
+          "wanted_kg": 660,
+          "bought_kg": 540,
+          "offers": 8,
+          "price_min": 107.82,
+          "price_max": 131.21,
+          "price_avg": 117.94
+        }
+      ]
+    }
+  ]
+}

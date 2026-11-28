@@ -1,0 +1,47 @@
+{
+ "sent": {
+  "P1": [
+   {
+    "rfq_id": "P1-06",
+    "lot_id": "LOT-T54-3",
+    "kg": 60,
+    "price_per_kg": 110.4,
+    "buyer_type": "INSTANT",
+    "markup": 0.956
+   },
+   {
+    "rfq_id": "P1-07",
+    "lot_id": "LOT-T54-4",
+    "kg": 60,
+    "price_per_kg": 128.98,
+    "buyer_type": "INSTANT",
+    "markup": 1.016
+   },
+   {
+    "rfq_id": "P1-05",
+    "lot_id": "LOT-T54-2",
+    "kg": 60,
+    "price_per_kg": 126.43,
+    "buyer_type": "INSTANT",
+    "markup": 1.076
+   },
+   {
+    "rfq_id": "P1-02",
+    "lot_id": "LOT-T54-1",
+    "kg": 60,
+    "price_per_kg": 112.76,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.036
+   },
+   {
+    "rfq_id": "P1-03",
+    "lot_id": "LOT-T54-1",
+    "kg": 60,
+    "price_per_kg": 119.29,
+    "buyer_type": "COMMERCIAL",
+    "markup": 1.096
+   }
+  ]
+ },
+ "rounds": []
+}

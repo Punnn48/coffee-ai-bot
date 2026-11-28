@@ -1,0 +1,5273 @@
+{
+  "sandbox:f1554f592b07027d:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:16:21.332994",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 121.08
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 108.77
+      }
+    ]
+  },
+  "sandbox:f1554f592b07027d:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:17:59.322474",
+    "offers": [
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 121.08
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 108.77
+      }
+    ]
+  },
+  "sandbox:f1554f592b07027d:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:19:37.408459",
+    "offers": [
+      {
+        "rfq_id": "R6-07",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 121.08
+      }
+    ]
+  },
+  "sandbox:f1554f592b07027d:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:21:15.346501",
+    "offers": [
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 121.08
+      }
+    ]
+  },
+  "sandbox:f1554f592b07027d:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:22:53.388783",
+    "offers": [
+      {
+        "rfq_id": "R8-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 121.08
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:48:06.900329",
+    "offers": [
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 114.74
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 112.79
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:49:24.973951",
+    "offers": [
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 360,
+        "price_per_kg": 112.79
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:51:02.056756",
+    "offers": [
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 360,
+        "price_per_kg": 114.74
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:57:46.203992"
+  },
+  "sandbox:510462c0a7cfa202:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T09:58:45.422036",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 112.33
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 110.58
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 114.16
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 88.53
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 83.04
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:00:24.069868",
+    "offers": [
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 112.33
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 110.58
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 114.16
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:02:04.757628",
+    "offers": [
+      {
+        "rfq_id": "R3-10",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R3-10",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 110.58
+      },
+      {
+        "rfq_id": "R3-10",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 112.33
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 114.16
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:03:39.121643",
+    "offers": [
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 112.33
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 110.58
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 114.16
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:05:18.082499",
+    "offers": [
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 112.33
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 110.58
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 114.16
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:06:55.153627",
+    "offers": [
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 360,
+        "price_per_kg": 112.33
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:08:34.064958",
+    "offers": [
+      {
+        "rfq_id": "R7-12",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R7-12",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 112.33
+      }
+    ]
+  },
+  "sandbox:510462c0a7cfa202:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:10:11.088021",
+    "offers": [
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 119.6
+      },
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 300,
+        "price_per_kg": 110.58
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:16:56.257169"
+  },
+  "sandbox:05280e7990b6efac:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:17:55.235478",
+    "offers": [
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 102.48
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 104.15
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 122.43
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 107.37
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:19:33.117472",
+    "offers": [
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 102.48
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 104.15
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 122.43
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:21:12.120602",
+    "offers": [
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 102.48
+      },
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 104.15
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 122.43
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:22:50.109884",
+    "offers": [
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 104.15
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 102.48
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:24:27.148050",
+    "offers": [
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 104.15
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 102.48
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:26:06.121235",
+    "offers": [
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 360,
+        "price_per_kg": 104.15
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:27:43.137578",
+    "offers": [
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 360,
+        "price_per_kg": 104.15
+      }
+    ]
+  },
+  "sandbox:05280e7990b6efac:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:29:21.123324",
+    "offers": [
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 102.48
+      },
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 122.43
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:36:05.733084"
+  },
+  "sandbox:002578341f0aea89:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:37:04.683994",
+    "offers": [
+      {
+        "rfq_id": "R1-09",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 118.39
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 111.1
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 110.41
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 100.91
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:38:42.733236",
+    "offers": [
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 118.39
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 111.1
+      },
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 110.41
+      },
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 100.91
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:40:21.606622",
+    "offers": [
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 118.39
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 111.1
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 110.41
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:41:58.790525",
+    "offers": [
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 118.39
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 111.1
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 110.41
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:43:36.718622",
+    "offers": [
+      {
+        "rfq_id": "R5-10",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 118.39
+      },
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 111.1
+      },
+      {
+        "rfq_id": "R5-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 110.41
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:45:14.656132",
+    "offers": [
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 300,
+        "price_per_kg": 118.39
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:46:52.619797",
+    "offers": [
+      {
+        "rfq_id": "R7-07",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 118.39
+      }
+    ]
+  },
+  "sandbox:002578341f0aea89:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:48:30.711344",
+    "offers": [
+      {
+        "rfq_id": "R8-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 131.81
+      },
+      {
+        "rfq_id": "R8-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 118.39
+      }
+    ]
+  },
+  "sandbox:fbeccf589a6c813d:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:55:15.226766"
+  },
+  "sandbox:fbeccf589a6c813d:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:55:45.427874",
+    "offers": [
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 114.5
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 115.22
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 104.26
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 111.2
+      }
+    ]
+  },
+  "sandbox:fbeccf589a6c813d:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:55:53.948819",
+    "offers": [
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 115.22
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 114.5
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 104.26
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 111.2
+      }
+    ]
+  },
+  "sandbox:fbeccf589a6c813d:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:56:03.186837",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 115.22
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 114.5
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 104.26
+      }
+    ]
+  },
+  "sandbox:6274750031f94812:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:56:15.645392"
+  },
+  "sandbox:b702b7431f4a8117:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:57:09.925453"
+  },
+  "sandbox:b702b7431f4a8117:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:58:10.019971",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 135.11
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 108.62
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 114.38
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 101.52
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 84.47
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:59:17.122994",
+    "offers": [
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 135.11
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 108.62
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 114.38
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T10:59:27.279413"
+  },
+  "sandbox:d1c211e1195b28d0:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:00:26.963841",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 109.18
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 104.41
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 108.81
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 116.89
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 104.17
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:02:03.996174",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 109.18
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 104.41
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 116.89
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 108.81
+      },
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 104.17
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:05:43.313982",
+    "offers": [
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 109.18
+      },
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 104.41
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 116.89
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 108.81
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:05:55.490386"
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:06:54.796894",
+    "offers": [
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 115.07
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 108.77
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 105.93
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.75
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 109.56
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:07:52.008371"
+  },
+  "sandbox:9cebc75b5cb74d40:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:19:05.094928"
+  },
+  "sandbox:ed00c4d99ecb6b95:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:19:29.791529"
+  },
+  "sandbox:ed00c4d99ecb6b95:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:19:57.707258",
+    "offers": [
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 121.98
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 112.11
+      }
+    ]
+  },
+  "sandbox:67e0170abb26d793:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:20:10.082928"
+  },
+  "sandbox:422b14a287d71d0d:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:36:35.621862",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 119.48
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 122.96
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 113.34
+      }
+    ]
+  },
+  "sandbox:5062fea63a248862:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:38:19.976583"
+  },
+  "sandbox:5062fea63a248862:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:38:38.574053",
+    "offers": [
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 130.3
+      }
+    ]
+  },
+  "sandbox:5062fea63a248862:offers:R2": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:38:57.094499"
+  },
+  "sandbox:5062fea63a248862:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:39:18.249124",
+    "offers": [
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 129.76
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 129.76
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:40:00.752726"
+  },
+  "sandbox:92724946211c1681:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:40:06.818313",
+    "offers": [
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 128.83
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 128.83
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:40:19.691016",
+    "offers": [
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 128.83
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 128.83
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:offers:R3": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:40:34.375242"
+  },
+  "sandbox:92724946211c1681:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:40:49.540060",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 128.19
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 129.85
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 116.9
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 108.72
+      },
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 108.72
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:offers:R5": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:41:11.858257"
+  },
+  "sandbox:92724946211c1681:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:41:19.924327",
+    "offers": [
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 127.94
+      },
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 128.94
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 107.64
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 84.99
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:41:34.712067",
+    "offers": [
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 105.7
+      },
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 83.46
+      }
+    ]
+  },
+  "sandbox:92724946211c1681:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:41:44.814667",
+    "offers": []
+  },
+  "sandbox:0f63075ec5efcb1e:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:48:29.117909"
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:49:09.391079",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 140.16
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 119.78
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 117.68
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 116.79
+      }
+    ]
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:49:25.606048",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 140.16
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 117.68
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 110.96
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 90.98
+      }
+    ]
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:49:39.846238",
+    "offers": [
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 137.44
+      },
+      {
+        "rfq_id": "R3-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 115.4
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 114.52
+      }
+    ]
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:49:47.975187",
+    "offers": [
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 137.44
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 115.4
+      },
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 114.52
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 108.8
+      },
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 89.23
+      }
+    ]
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R5": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:49:59.227426"
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R6": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:50:09.322669"
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:50:21.535455",
+    "offers": []
+  },
+  "sandbox:0f63075ec5efcb1e:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:51:58.882997",
+    "offers": []
+  },
+  "sandbox:292e1dbfd1b0a84e:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:53:12.358952"
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:53:26.471467",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 140.08
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 125.46
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 125.46
+      }
+    ]
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:53:41.878032",
+    "offers": [
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 140.08
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 125.46
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 122.86
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 112.14
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 100.0
+      }
+    ]
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:53:56.552965",
+    "offers": [
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 139.52
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 123.02
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 120.47
+      },
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 98.07
+      }
+    ]
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:54:18.367481",
+    "offers": [
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 123.02
+      },
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 120.47
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 98.07
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 84.63
+      }
+    ]
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:54:26.475111",
+    "offers": [
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 122.28
+      },
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 119.74
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 97.08
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 83.79
+      }
+    ]
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R6": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:55:27.650805"
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R7": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T11:55:41.870807"
+  },
+  "sandbox:292e1dbfd1b0a84e:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T11:55:54.823204",
+    "offers": [
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 82.2
+      }
+    ]
+  },
+  "sandbox:a20320df7654bfc0:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:01:17.730831"
+  },
+  "sandbox:a20320df7654bfc0:offers:R1": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T12:02:16.630623"
+  },
+  "sandbox:5ee3ff8f3faf3c51:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:02:35.055762"
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:02:41.106864",
+    "offers": [
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 130.81
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 130.81
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:02:54.566974",
+    "offers": [
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 130.81
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 130.81
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R3": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T12:03:08.527080"
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:03:14.577361",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 130.16
+      },
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 119.01
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 112.54
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:03:41.344227",
+    "offers": [
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 111.86
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 117.83
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 94.76
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:03:51.476020",
+    "offers": [
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 111.75
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 117.83
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:04:05.645348",
+    "offers": [
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 115.71
+      },
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 93.05
+      }
+    ]
+  },
+  "sandbox:5ee3ff8f3faf3c51:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:04:18.487523",
+    "offers": [
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 115.59
+      },
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 92.96
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T12:07:55.655397"
+  },
+  "sandbox:62b7df1deac01254:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:08:53.589906",
+    "offers": [
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 122.99
+      },
+      {
+        "rfq_id": "R1-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 122.99
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 122.23
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:09:38.057226",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 122.99
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 122.23
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:09:50.198333",
+    "offers": [
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 120.6
+      },
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 119.86
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:10:00.321053",
+    "offers": [
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 120.6
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 120.6
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 119.86
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 115.78
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:10:10.457901",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 119.87
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 119.13
+      },
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 114.63
+      }
+    ]
+  },
+  "sandbox:62b7df1deac01254:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:10:20.613443",
+    "offers": [
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 119.75
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 119.01
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 119.75
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 119.01
+      },
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 114.63
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:32:31.791630"
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:34:33.265107",
+    "offers": [
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 300,
+        "price_per_kg": 128.45
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 128.45
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 126.21
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:34:53.664854",
+    "offers": [
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 300,
+        "price_per_kg": 128.45
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 126.21
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:36:31.672262",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 300,
+        "price_per_kg": 125.95
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 125.95
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 123.75
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:38:09.653622",
+    "offers": [
+      {
+        "rfq_id": "R4-10",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 125.95
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 125.95
+      },
+      {
+        "rfq_id": "R4-10",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 123.75
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 123.75
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 116.67
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:39:47.603407",
+    "offers": [
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 125.18
+      },
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 125.18
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 123.0
+      },
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 123.0
+      },
+      {
+        "rfq_id": "R5-10",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 115.51
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:41:25.644669",
+    "offers": [
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 360,
+        "price_per_kg": 125.06
+      },
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 125.06
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:43:03.651332",
+    "offers": [
+      {
+        "rfq_id": "R7-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 360,
+        "price_per_kg": 124.94
+      },
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 124.94
+      }
+    ]
+  },
+  "sandbox:fc0bb86d298d34e5:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:44:41.647741",
+    "offers": [
+      {
+        "rfq_id": "R8-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 360,
+        "price_per_kg": 124.82
+      },
+      {
+        "rfq_id": "R8-10",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 124.82
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:51:26.875553"
+  },
+  "sandbox:9f7b64a535048327:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:52:25.142364",
+    "offers": [
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.59
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 118.49
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 118.49
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:54:03.034839",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 118.49
+      },
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.59
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 118.49
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:55:40.966034",
+    "offers": [
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 116.19
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 123.15
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 116.19
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:57:19.043233",
+    "offers": [
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 116.19
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 123.15
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 116.19
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 119.41
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T12:58:57.031125",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 115.48
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 115.48
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 121.92
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 118.21
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:00:34.965431",
+    "offers": [
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 115.37
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:02:13.001128",
+    "offers": [
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 115.26
+      }
+    ]
+  },
+  "sandbox:9f7b64a535048327:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:03:50.979307",
+    "offers": [
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 115.15
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:10:36.424493"
+  },
+  "sandbox:6bd9863262052347:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:11:35.061021",
+    "offers": [
+      {
+        "rfq_id": "R1-10",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 132.16
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 132.16
+      },
+      {
+        "rfq_id": "R1-10",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 125.79
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:13:12.930324",
+    "offers": [
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 132.16
+      },
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 132.16
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 125.79
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:14:50.936307",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 129.6
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 129.6
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 123.35
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:16:28.955375",
+    "offers": [
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 129.6
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 129.6
+      },
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 123.35
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 123.35
+      },
+      {
+        "rfq_id": "R4-11",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 97.84
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:18:08.263987",
+    "offers": [
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 128.81
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 128.81
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 122.59
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 122.59
+      },
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 96.87
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:19:45.443901",
+    "offers": [
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 360,
+        "price_per_kg": 128.68
+      },
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 128.68
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:21:23.221967",
+    "offers": [
+      {
+        "rfq_id": "R7-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 360,
+        "price_per_kg": 128.56
+      },
+      {
+        "rfq_id": "R7-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 128.56
+      },
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 128.56
+      }
+    ]
+  },
+  "sandbox:6bd9863262052347:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:23:01.229549",
+    "offers": [
+      {
+        "rfq_id": "R8-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 360,
+        "price_per_kg": 122.23
+      },
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 122.23
+      }
+    ]
+  },
+  "sandbox:64d5729009184c32:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:29:45.978352"
+  },
+  "sandbox:64d5729009184c32:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:30:44.658178",
+    "offers": [
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 129.97
+      },
+      {
+        "rfq_id": "R1-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 129.97
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 115.94
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:31:14.330974"
+  },
+  "sandbox:b0626154564e82a8:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:31:29.471770",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 130.3
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 128.69
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:32:47.781114",
+    "offers": [
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 130.3
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 128.69
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:34:10.221394",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 129.76
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 129.76
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:34:25.572262",
+    "offers": [
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 129.64
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 127.76
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 111.7
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:34:42.732652",
+    "offers": [
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 129.52
+      },
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 129.52
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 111.02
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:36:21.120523",
+    "offers": [
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 129.39
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 129.39
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:36:51.623948",
+    "offers": [
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 129.27
+      },
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 126.74
+      }
+    ]
+  },
+  "sandbox:b0626154564e82a8:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:37:05.324330",
+    "offers": [
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 129.15
+      }
+    ]
+  },
+  "sandbox:d38c637f5dad7533:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:40:49.815034"
+  },
+  "sandbox:d38c637f5dad7533:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:41:49.569127",
+    "offers": [
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 124.71
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 124.71
+      }
+    ]
+  },
+  "sandbox:d38c637f5dad7533:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:43:27.709654",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 124.71
+      },
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 124.71
+      }
+    ]
+  },
+  "sandbox:d38c637f5dad7533:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:45:05.498322",
+    "offers": [
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 122.29
+      },
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 122.29
+      }
+    ]
+  },
+  "sandbox:d38c637f5dad7533:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:46:43.454058",
+    "offers": [
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 122.29
+      },
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 122.29
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 120.19
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 97.09
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T13:48:07.088464"
+  },
+  "sandbox:c173036e564351eb:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:49:04.826899",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 132.97
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 122.47
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 122.47
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:49:38.867635",
+    "offers": [
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 132.97
+      },
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 122.47
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 122.47
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:49:56.642880",
+    "offers": [
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 130.38
+      },
+      {
+        "rfq_id": "R3-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 120.09
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:50:02.900508",
+    "offers": [
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 130.38
+      },
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 120.09
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 120.09
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:50:16.591447",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 129.59
+      },
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 119.37
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 119.37
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 120.91
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:50:28.996305",
+    "offers": [
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 129.46
+      },
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 240,
+        "price_per_kg": 119.25
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:50:45.736342",
+    "offers": [
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 119.14
+      }
+    ]
+  },
+  "sandbox:c173036e564351eb:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:51:01.287579",
+    "offers": [
+      {
+        "rfq_id": "R8-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 119.02
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T13:51:41.375983"
+  },
+  "sandbox:81109d35bba0f2fc:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:51:50.692683",
+    "offers": [
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 118.78
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 118.67
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:00.612247",
+    "offers": [
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 118.78
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 118.67
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:02.830398",
+    "offers": [
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 116.49
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 116.36
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:04.899599",
+    "offers": [
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 116.49
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 116.36
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:06.992273",
+    "offers": [
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 115.77
+      },
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 115.65
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:13.231603",
+    "offers": [
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 115.55
+      },
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 115.43
+      }
+    ]
+  },
+  "sandbox:81109d35bba0f2fc:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:53:15.326037",
+    "offers": [
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 115.44
+      },
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 115.32
+      }
+    ]
+  },
+  "sandbox:87a81564a8df1149:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:58:27.885624"
+  },
+  "sandbox:522efe84a2025f59:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T13:59:30.591458"
+  },
+  "sandbox:522efe84a2025f59:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T13:59:47.161861",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 127.15
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 127.15
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 118.41
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:00:03.841171",
+    "offers": [
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 127.15
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 127.15
+      },
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 118.41
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:00:26.616472",
+    "offers": [
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 124.67
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 124.67
+      },
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 116.11
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:00:43.236663",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 124.67
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 124.67
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 116.11
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 112.66
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:00:59.706319",
+    "offers": [
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 123.92
+      },
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 123.92
+      },
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 115.41
+      },
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 111.98
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:01:09.691177",
+    "offers": [
+      {
+        "rfq_id": "R6-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 123.8
+      },
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 123.8
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:01:25.992819",
+    "offers": [
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 123.68
+      },
+      {
+        "rfq_id": "R7-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 123.68
+      }
+    ]
+  },
+  "sandbox:522efe84a2025f59:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:01:41.708496",
+    "offers": [
+      {
+        "rfq_id": "R8-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 123.56
+      },
+      {
+        "rfq_id": "R8-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 123.56
+      },
+      {
+        "rfq_id": "R8-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 111.65
+      }
+    ]
+  },
+  "sandbox:b066ff4ccd403456:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:03:17.084097"
+  },
+  "sandbox:b066ff4ccd403456:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:03:45.896578",
+    "offers": [
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.62
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.62
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 122.71
+      }
+    ]
+  },
+  "sandbox:b066ff4ccd403456:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:04:02.410012",
+    "offers": [
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 129.62
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 129.62
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 122.71
+      }
+    ]
+  },
+  "sandbox:b066ff4ccd403456:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:04:17.857574",
+    "offers": [
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.1
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 127.11
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 120.33
+      }
+    ]
+  },
+  "sandbox:b066ff4ccd403456:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:04:35.566136",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 128.98
+      },
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 120.33
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 120.33
+      }
+    ]
+  },
+  "sandbox:b066ff4ccd403456:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:06:13.556296",
+    "offers": [
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 128.85
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 128.85
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 119.59
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T14:06:30.477619"
+  },
+  "sandbox:1a5d5380b62107f8:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:07:29.338949",
+    "offers": [
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 130.03
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 130.03
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 119.34
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:08:04.964576",
+    "offers": [
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 127.76
+      },
+      {
+        "rfq_id": "R2-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 119.34
+      },
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 110.02
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:08:24.419360",
+    "offers": [
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 125.28
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 107.89
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 107.89
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:08:36.883122",
+    "offers": [
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 125.28
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 107.89
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 95.69
+      },
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 86.08
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:08:47.253754",
+    "offers": [
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 106.81
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 94.73
+      }
+    ]
+  },
+  "sandbox:1a5d5380b62107f8:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:09:11.584527",
+    "offers": []
+  },
+  "sandbox:1a5d5380b62107f8:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:09:21.402540",
+    "offers": []
+  },
+  "sandbox:1a5d5380b62107f8:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:09:52.508341",
+    "offers": []
+  },
+  "sandbox:6791eca4fbbe78b5:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:15:09.381403"
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:15:32.990889",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 135.14
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 135.14
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 125.4
+      },
+      {
+        "rfq_id": "R1-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.4
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:15:50.714379",
+    "offers": [
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 135.14
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 135.14
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 125.4
+      },
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.4
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:15:59.860150",
+    "offers": [
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 132.53
+      },
+      {
+        "rfq_id": "R3-09",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 132.53
+      },
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 240,
+        "price_per_kg": 122.95
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 122.95
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:16:10.422148",
+    "offers": [
+      {
+        "rfq_id": "R4-11",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 132.53
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 122.95
+      },
+      {
+        "rfq_id": "R4-10",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 122.95
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 117.09
+      },
+      {
+        "rfq_id": "R4-10",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 117.09
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 113.02
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:17:48.110953",
+    "offers": [
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 131.2
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 122.21
+      },
+      {
+        "rfq_id": "R5-09",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 122.21
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 116.38
+      },
+      {
+        "rfq_id": "R5-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 116.38
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:19:26.635181",
+    "offers": [
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 131.2
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 131.2
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 300,
+        "price_per_kg": 122.09
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:21:04.165242",
+    "offers": [
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 360,
+        "price_per_kg": 121.97
+      },
+      {
+        "rfq_id": "R7-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 121.97
+      },
+      {
+        "rfq_id": "R7-10",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 121.97
+      },
+      {
+        "rfq_id": "R7-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 128.84
+      }
+    ]
+  },
+  "sandbox:6791eca4fbbe78b5:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:22:42.126137",
+    "offers": [
+      {
+        "rfq_id": "R8-04",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 128.71
+      },
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 128.71
+      },
+      {
+        "rfq_id": "R8-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 116.04
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:26:08.121045"
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:26:16.684749",
+    "offers": [
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 130.96
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 130.96
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:26:26.830207",
+    "offers": [
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 130.96
+      },
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 130.96
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:26:41.307373",
+    "offers": [
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 240,
+        "price_per_kg": 130.42
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 130.42
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:27:16.004779",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 130.3
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 122.9
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 118.85
+      },
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 93.75
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:27:28.209951",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 130.17
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 122.16
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 118.13
+      },
+      {
+        "rfq_id": "R5-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 92.82
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:27:38.558625",
+    "offers": [
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 122.04
+      },
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 118.02
+      },
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 92.82
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:27:53.061793",
+    "offers": [
+      {
+        "rfq_id": "R7-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 91.15
+      }
+    ]
+  },
+  "sandbox:fb3586a3a1fe1d56:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:28:06.935451",
+    "offers": [
+      {
+        "rfq_id": "R8-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 91.06
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:appraisal": {
+    "status": "SERVER_CONFIRMED",
+    "updated_at": "2026-11-18T14:28:50.567347"
+  },
+  "sandbox:61ce1b610dd001d0:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:29:40.581226",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 126.75
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 124.48
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:29:54.389603",
+    "offers": [
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 126.75
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 126.75
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:30:00.596220",
+    "offers": [
+      {
+        "rfq_id": "R3-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 124.29
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 124.29
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:30:12.126436",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 124.29
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 122.05
+      },
+      {
+        "rfq_id": "R4-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 113.06
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:30:28.098221",
+    "offers": [
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 123.53
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 121.32
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 111.94
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:30:40.735770",
+    "offers": [
+      {
+        "rfq_id": "R6-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 121.2
+      },
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 111.94
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:30:53.536555",
+    "offers": [
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 180,
+        "price_per_kg": 109.92
+      }
+    ]
+  },
+  "sandbox:61ce1b610dd001d0:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:31:05.067618",
+    "offers": []
+  },
+  "sandbox:f3db9eeba98fd6a6:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:39:46.546488"
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:40:45.882055",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 136.68
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.81
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 122.06
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.89
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:41:28.106204",
+    "offers": [
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.81
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 122.06
+      },
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 111.89
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:41:43.391086",
+    "offers": [
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 119.68
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 119.68
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 109.72
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:42:01.474967",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 119.68
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:42:09.562805",
+    "offers": [
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 118.49
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:42:20.702614",
+    "offers": [
+      {
+        "rfq_id": "R6-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 118.49
+      }
+    ]
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:42:35.107031",
+    "offers": []
+  },
+  "sandbox:f3db9eeba98fd6a6:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:42:56.277505",
+    "offers": []
+  },
+  "sandbox:4f27fa9684d2c142:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T14:48:39.346306"
+  },
+  "sandbox:f1554f592b07027d:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T15:47:27.457117"
+  },
+  "sandbox:f1554f592b07027d:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T15:48:26.215016",
+    "offers": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 128.57
+      }
+    ]
+  },
+  "sandbox:f1554f592b07027d:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T15:50:03.996465",
+    "offers": [
+      {
+        "rfq_id": "R2-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 300,
+        "price_per_kg": 128.57
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:28:18.225477"
+  },
+  "sandbox:be2b6570cd5f3568:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:29:15.794572",
+    "offers": [
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 132.92
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 121.85
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:30:53.805943",
+    "offers": [
+      {
+        "rfq_id": "R2-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 132.92
+      },
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 121.85
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:32:32.754606",
+    "offers": [
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 300,
+        "price_per_kg": 130.34
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 119.48
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:34:09.750178",
+    "offers": [
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 130.34
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 119.48
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 130.34
+      }
+    ]
+  },
+  "sandbox:be2b6570cd5f3568:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T16:35:47.755865",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 129.04
+      },
+      {
+        "rfq_id": "R5-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 118.76
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 118.76
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:48:09.604261",
+    "offers": [
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 133.27
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 133.27
+      },
+      {
+        "rfq_id": "R3-07",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 125.59
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:49:47.689023",
+    "offers": [
+      {
+        "rfq_id": "R4-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 133.15
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 125.59
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 113.11
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:51:25.704562",
+    "offers": [
+      {
+        "rfq_id": "R5-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 133.02
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 124.34
+      },
+      {
+        "rfq_id": "R5-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 112.42
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:53:03.752587",
+    "offers": [
+      {
+        "rfq_id": "R6-01",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 132.89
+      },
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 132.89
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 124.34
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:54:41.675527",
+    "offers": [
+      {
+        "rfq_id": "R7-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 132.77
+      },
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 132.77
+      },
+      {
+        "rfq_id": "R7-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 112.2
+      }
+    ]
+  },
+  "sandbox:b702b7431f4a8117:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T20:56:20.589059",
+    "offers": [
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 132.64
+      },
+      {
+        "rfq_id": "R8-06",
+        "lot_id": "LOT-T54-2",
+        "kg": 120,
+        "price_per_kg": 132.64
+      },
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 121.98
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:07:19.540791",
+    "offers": [
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-5",
+        "kg": 180,
+        "price_per_kg": 128.3
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 128.3
+      },
+      {
+        "rfq_id": "R3-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 113.69
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 119.44
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:10:35.695971",
+    "offers": [
+      {
+        "rfq_id": "R5-10",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 127.01
+      },
+      {
+        "rfq_id": "R5-11",
+        "lot_id": "LOT-T54-5",
+        "kg": 60,
+        "price_per_kg": 127.01
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 113.0
+      },
+      {
+        "rfq_id": "R5-10",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 118.25
+      },
+      {
+        "rfq_id": "R5-11",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 118.25
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:12:13.615121",
+    "offers": [
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 240,
+        "price_per_kg": 127.01
+      },
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 127.01
+      },
+      {
+        "rfq_id": "R6-09",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 112.89
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:13:51.600425",
+    "offers": [
+      {
+        "rfq_id": "R7-08",
+        "lot_id": "LOT-T54-5",
+        "kg": 240,
+        "price_per_kg": 124.72
+      },
+      {
+        "rfq_id": "R7-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 124.72
+      },
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 112.78
+      }
+    ]
+  },
+  "sandbox:d1c211e1195b28d0:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:15:29.596905",
+    "offers": [
+      {
+        "rfq_id": "R8-09",
+        "lot_id": "LOT-T54-5",
+        "kg": 240,
+        "price_per_kg": 124.6
+      },
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 112.67
+      },
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-5",
+        "kg": 120,
+        "price_per_kg": 124.6
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:24:52.553612",
+    "offers": [
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 122.19
+      },
+      {
+        "rfq_id": "R2-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 125.13
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 115.5
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:26:30.132786",
+    "offers": [
+      {
+        "rfq_id": "R3-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 119.82
+      },
+      {
+        "rfq_id": "R3-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 122.7
+      },
+      {
+        "rfq_id": "R3-09",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 120.29
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:28:08.166513",
+    "offers": [
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 119.82
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 120.29
+      },
+      {
+        "rfq_id": "R4-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 122.7
+      },
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 113.27
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:29:46.312707",
+    "offers": [
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-6",
+        "kg": 120,
+        "price_per_kg": 119.1
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 121.47
+      },
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 112.57
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:31:24.257638",
+    "offers": [
+      {
+        "rfq_id": "R6-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 118.98
+      },
+      {
+        "rfq_id": "R6-09",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 118.98
+      },
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 121.47
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:33:02.266078",
+    "offers": [
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 118.87
+      },
+      {
+        "rfq_id": "R7-02",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 118.87
+      },
+      {
+        "rfq_id": "R7-03",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 112.35
+      }
+    ]
+  },
+  "sandbox:9089ed8ee6a2791f:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:34:40.242184",
+    "offers": [
+      {
+        "rfq_id": "R8-08",
+        "lot_id": "LOT-T54-6",
+        "kg": 180,
+        "price_per_kg": 118.75
+      },
+      {
+        "rfq_id": "R8-05",
+        "lot_id": "LOT-T54-6",
+        "kg": 60,
+        "price_per_kg": 118.75
+      },
+      {
+        "rfq_id": "R8-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 112.24
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:42:23.993078",
+    "offers": [
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 129.1
+      },
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 114.89
+      },
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 114.89
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:44:01.953912",
+    "offers": [
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 129.1
+      },
+      {
+        "rfq_id": "R2-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 114.89
+      },
+      {
+        "rfq_id": "R2-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 118.52
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:45:39.962808",
+    "offers": [
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 126.59
+      },
+      {
+        "rfq_id": "R3-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 112.66
+      },
+      {
+        "rfq_id": "R3-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 112.66
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:47:17.923222",
+    "offers": [
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 126.59
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 112.66
+      },
+      {
+        "rfq_id": "R4-08",
+        "lot_id": "LOT-T54-4",
+        "kg": 120,
+        "price_per_kg": 116.23
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:48:55.855368",
+    "offers": [
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.82
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.98
+      },
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 89.89
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:50:33.932973",
+    "offers": [
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.7
+      },
+      {
+        "rfq_id": "R6-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.7
+      },
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.87
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:52:11.936527",
+    "offers": [
+      {
+        "rfq_id": "R7-07",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.58
+      },
+      {
+        "rfq_id": "R7-01",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.58
+      },
+      {
+        "rfq_id": "R7-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.76
+      }
+    ]
+  },
+  "sandbox:65a4d1cd5e9eec15:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T21:53:49.930622",
+    "offers": [
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 125.46
+      },
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 125.46
+      },
+      {
+        "rfq_id": "R8-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 111.65
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:appraisal": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:00:34.937789"
+  },
+  "sandbox:00ef6b500d177467:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:01:33.171276",
+    "offers": [
+      {
+        "rfq_id": "R1-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 132.56
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:03:11.194796",
+    "offers": [
+      {
+        "rfq_id": "R2-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 132.56
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:04:49.096099",
+    "offers": [
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 129.98
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:06:27.078916",
+    "offers": [
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.98
+      },
+      {
+        "rfq_id": "R4-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 118.17
+      },
+      {
+        "rfq_id": "R4-01",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 129.98
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:08:05.157994",
+    "offers": [
+      {
+        "rfq_id": "R5-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 128.69
+      },
+      {
+        "rfq_id": "R5-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 128.69
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:09:43.065944",
+    "offers": [
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 128.69
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:11:21.106284",
+    "offers": [
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 126.37
+      }
+    ]
+  },
+  "sandbox:00ef6b500d177467:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:12:59.064396",
+    "offers": [
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 126.25
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R1": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:20:42.269952",
+    "offers": [
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R1-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R1-06",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 124.86
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R2": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:22:20.234023",
+    "offers": [
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R2-09",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 132.43
+      },
+      {
+        "rfq_id": "R2-08",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 124.86
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R3": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:23:58.854541",
+    "offers": [
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 129.85
+      },
+      {
+        "rfq_id": "R3-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 129.85
+      },
+      {
+        "rfq_id": "R3-05",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 122.44
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R4": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:25:36.176672",
+    "offers": [
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.85
+      },
+      {
+        "rfq_id": "R4-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 122.44
+      },
+      {
+        "rfq_id": "R4-09",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 122.44
+      },
+      {
+        "rfq_id": "R4-07",
+        "lot_id": "LOT-T54-4",
+        "kg": 60,
+        "price_per_kg": 94.03
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R5": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:27:14.233124",
+    "offers": [
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 129.07
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 129.07
+      },
+      {
+        "rfq_id": "R5-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 121.7
+      },
+      {
+        "rfq_id": "R5-04",
+        "lot_id": "LOT-T54-3",
+        "kg": 60,
+        "price_per_kg": 121.7
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R6": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:28:52.192680",
+    "offers": [
+      {
+        "rfq_id": "R6-02",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 128.94
+      },
+      {
+        "rfq_id": "R6-06",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 128.94
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R7": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:30:30.181742",
+    "offers": [
+      {
+        "rfq_id": "R7-08",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 128.82
+      },
+      {
+        "rfq_id": "R7-05",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 128.82
+      }
+    ]
+  },
+  "sandbox:9cebc75b5cb74d40:offers:R8": {
+    "status": "DRY_RUN",
+    "updated_at": "2026-11-18T22:32:08.173366",
+    "offers": [
+      {
+        "rfq_id": "R8-03",
+        "lot_id": "LOT-T54-1",
+        "kg": 240,
+        "price_per_kg": 128.69
+      },
+      {
+        "rfq_id": "R8-07",
+        "lot_id": "LOT-T54-1",
+        "kg": 120,
+        "price_per_kg": 128.69
+      }
+    ]
+  }
+}

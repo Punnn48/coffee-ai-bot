@@ -1,0 +1,29 @@
+{
+  "sent": {
+    "R1": [
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 180,
+        "price_per_kg": 117.49,
+        "buyer": "4 ชุมพรคั่วบด",
+        "buyer_type": "COMMERCIAL",
+        "tv": 123.18,
+        "markup": 0.953807,
+        "offered_kg": 180
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-4",
+        "kg": 180,
+        "price_per_kg": 116.77,
+        "buyer": "4 ชุมพรคั่วบด",
+        "buyer_type": "COMMERCIAL",
+        "tv": 122.43,
+        "markup": 0.95377,
+        "offered_kg": 180
+      }
+    ]
+  },
+  "rounds": []
+}

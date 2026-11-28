@@ -1,0 +1,51 @@
+{
+  "sent": {
+    "R1": [
+      {
+        "rfq_id": "R1-05",
+        "lot_id": "LOT-T54-2",
+        "kg": 180,
+        "price_per_kg": 137.01,
+        "buyer": "1 ดอยช้างโรสเตอร์",
+        "buyer_type": "SPECIALTY",
+        "tv": 133.01,
+        "markup": 1.030073,
+        "offered_kg": 180
+      },
+      {
+        "rfq_id": "R1-08",
+        "lot_id": "LOT-T54-2",
+        "kg": 60,
+        "price_per_kg": 137.01,
+        "buyer": "1 ดอยช้างโรสเตอร์",
+        "buyer_type": "SPECIALTY",
+        "tv": 133.01,
+        "markup": 1.030073,
+        "offered_kg": 60
+      },
+      {
+        "rfq_id": "R1-04",
+        "lot_id": "LOT-T54-1",
+        "kg": 60,
+        "price_per_kg": 117.42,
+        "buyer": "4 ชุมพรคั่วบด",
+        "buyer_type": "COMMERCIAL",
+        "tv": 114.0,
+        "markup": 1.03,
+        "offered_kg": 60
+      },
+      {
+        "rfq_id": "R1-02",
+        "lot_id": "LOT-T54-3",
+        "kg": 120,
+        "price_per_kg": 121.44,
+        "buyer": "5 อินสแตนท์ไทย",
+        "buyer_type": "INSTANT",
+        "tv": 117.9,
+        "markup": 1.030025,
+        "offered_kg": 120
+      }
+    ]
+  },
+  "rounds": []
+}
