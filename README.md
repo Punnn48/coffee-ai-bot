@@ -14,8 +14,8 @@
 
 *  Achievements
 
-- **PM & AI Bot Assessment:** 8.88 / 10
-- **AI Bot Competition (3 Days):** 76.35 / 100
+- **PM & AI Bot Assessment:** 8.34 / 10**
+- **AI Bot Competition (3 Days):** 19.85 / 26**
 - **Popular Vote Award:** รางวัลขวัญใจผู้เข้าแข่งขัน (ได้รับคะแนนโหวตจากผู้เข้าแข่งขัน)
 
 *  What I Gained
@@ -35,8 +35,8 @@ Our team developed an **AI Seller Agent** designed to negotiate against the judg
 - **Project Manager:** Created daily plans, assigned tasks, and submitted progress reports.
 
 * Achievements
-- PM & AI Bot Assessment: **8.88 / 10**
-- AI Bot Competition (3 Days): **76.35 / 100**
+- PM & AI Bot Assessment: **8.34 / 10**
+- AI Bot Competition (3 Days): **19.85 / 26**
 - **Popular Vote Award:** Voted by fellow competitors.
 
 *An experience combining AI development, leadership, project management, and teamwork.*
